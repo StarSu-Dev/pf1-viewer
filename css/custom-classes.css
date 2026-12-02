@@ -1,0 +1,99 @@
+/* Класс «Дьявол»: контрастная оранжевая тема карточки */
+.content.devil {
+  --accent: #ff7a18;
+  --accent-soft: rgba(255, 122, 24, 0.14);
+  --accent2: #b35708;
+  --link: #ffb066;
+}
+.content.devil .table-wrap tbody tr.row-hl td {
+  background: rgba(255, 122, 24, 0.16);
+}
+.content.devil .table-wrap tbody tr.row-hl td:first-child {
+  background: rgba(255, 122, 24, 0.22);
+}
+.content.devil .class-photo {
+  border-color: var(--accent2);
+  box-shadow:
+    0 0 0 2px var(--accent-soft),
+    var(--shadow);
+}
+
+/* Класс «Лич»: контрастная зелёная тема карточки */
+.content.lich {
+  --accent: #7ee08a;
+  --accent-soft: rgba(126, 224, 138, 0.14);
+  --accent2: #3f9e5a;
+  --link: #a8efb1;
+}
+.content.lich .table-wrap tbody tr.row-hl td {
+  background: rgba(126, 224, 138, 0.16);
+}
+.content.lich .table-wrap tbody tr.row-hl td:first-child {
+  background: rgba(126, 224, 138, 0.22);
+}
+.content.lich .class-photo {
+  border-color: var(--accent2);
+  box-shadow:
+    0 0 0 2px var(--accent-soft),
+    var(--shadow);
+}
+
+/* Общая радуга для темы «Трикстер» */
+:root {
+  --rainbow: linear-gradient(
+    90deg,
+    #ff5e7a,
+    #ffb84d,
+    #ffe94d,
+    #5de38a,
+    #4dc9ff,
+    #b06bff,
+    #ff5e7a
+  );
+}
+
+/* Класс «Трикстер»: радужная тема карточки */
+.content.trickster {
+  --accent: #f05bd0;
+  --accent-soft: rgba(240, 91, 208, 0.14);
+  --accent2: #a03cc0;
+  --link: #ff8fe0;
+}
+.content.trickster > h2,
+.content.trickster > h3 {
+  background: var(--rainbow);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.content.trickster .table-wrap tbody tr.row-hl td {
+  background: linear-gradient(
+    90deg,
+    rgba(255, 94, 122, 0.1),
+    rgba(255, 184, 77, 0.1),
+    rgba(255, 233, 77, 0.1),
+    rgba(93, 227, 138, 0.1),
+    rgba(77, 201, 255, 0.1),
+    rgba(176, 107, 255, 0.1)
+  );
+}
+.content.trickster .table-wrap tbody tr.row-hl td:first-child {
+  background: linear-gradient(
+    90deg,
+    rgba(255, 94, 122, 0.3),
+    rgba(255, 184, 77, 0.3),
+    rgba(93, 227, 138, 0.3),
+    rgba(77, 201, 255, 0.3),
+    rgba(176, 107, 255, 0.3)
+  );
+}
+.content.trickster .class-photo {
+  border: 3px solid transparent;
+  background:
+    linear-gradient(var(--bg), var(--bg)) padding-box,
+    var(--rainbow) border-box;
+}
+.content.trickster .intro {
+  white-space: pre-line;
+  line-height: 1.65;
+}
