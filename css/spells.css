@@ -1,0 +1,162 @@
+/* ── Заклинания: фильтры в списке ─────────── */
+.spell-filters {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px;
+  border-bottom: 1px solid var(--line);
+  background: var(--panel);
+}
+.spell-filters input,
+.spell-filters select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 7px 10px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--panel2);
+  color: var(--text);
+  font-size: 13px;
+}
+.spell-filters input:focus,
+.spell-filters select:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+.spell-filters button {
+  align-self: flex-end;
+  padding: 5px 12px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: none;
+  color: var(--muted);
+  cursor: pointer;
+  font-size: 12px;
+}
+.spell-filters button:hover {
+  color: var(--text);
+  border-color: var(--accent);
+}
+
+.spell-count {
+  padding: 8px 16px;
+  font-size: 12px;
+  color: var(--muted);
+  border-bottom: 1px solid var(--line);
+}
+
+.spell-lvl {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 1px 6px;
+  border-radius: 8px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+/* ── Карточка заклинания ─────────────────── */
+.spell-extra-schools {
+  color: var(--muted);
+  font-size: 12px;
+  margin-top: 3px;
+}
+.spell-card a.spell-link,
+.spell-card .chip a {
+  color: var(--link);
+  text-decoration: none;
+  border-bottom: 1px dotted var(--link);
+}
+.spell-card a.spell-link:hover,
+.spell-card .chip a:hover {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+}
+.spell-text {
+  line-height: 1.65;
+  color: var(--body);
+  margin: 12px 0;
+}
+.spell-text p {
+  margin: 8px 0;
+}
+.spell-text .spell-li {
+  margin: 3px 0;
+}
+.spell-text .spell-subhead {
+  margin: 14px 0 4px;
+  color: var(--accent);
+  font-size: 15.5px;
+  font-weight: 600;
+}
+.spell-text .table-wrap {
+  margin: 10px 0;
+}
+
+/* ── Бафф/дебаф и подсветка эффектов в карточке ── */
+.spell-kind {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  border-radius: 20px;
+  padding: 3px 10px;
+  margin-left: 6px;
+  vertical-align: 4px;
+  white-space: nowrap;
+  border: 1px solid transparent;
+}
+.spell-kind.buff {
+  color: #4ade80;
+  background: rgba(74, 222, 128, 0.13);
+  border-color: rgba(74, 222, 128, 0.38);
+}
+.spell-kind.debuff {
+  color: #f87171;
+  background: rgba(248, 113, 113, 0.13);
+  border-color: rgba(248, 113, 113, 0.38);
+}
+.spell-kind.mixed {
+  color: #fbbf24;
+  background: rgba(251, 191, 36, 0.13);
+  border-color: rgba(251, 191, 36, 0.38);
+}
+.spell-mod {
+  display: inline-block;
+  padding: 0 5px;
+  border-radius: 6px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.45;
+  border: 1px solid transparent;
+  white-space: nowrap;
+}
+.spell-mod.spell-plus {
+  color: #4ade80;
+  background: rgba(74, 222, 128, 0.12);
+  border-color: rgba(74, 222, 128, 0.35);
+}
+.spell-mod.spell-minus {
+  color: #f87171;
+  background: rgba(248, 113, 113, 0.12);
+  border-color: rgba(248, 113, 113, 0.35);
+}
+.spell-card code.dice {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+@media (max-width: 760px) {
+  .spell-card th {
+    white-space: normal;
+  }
+  .spell-card table {
+    font-size: 13px;
+  }
+  .spell-card th,
+  .spell-card td {
+    padding: 5px 7px;
+  }
+}

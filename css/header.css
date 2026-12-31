@@ -1,0 +1,106 @@
+/* ── Шапка ─────────────────────────────── */
+header {
+  position: relative;
+  padding: 10px 20px;
+  background: var(--panel);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  box-shadow: var(--shadow);
+  z-index: 5;
+}
+.logo {
+  font-size: 19px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  color: var(--accent);
+  text-decoration: none;
+  white-space: nowrap;
+}
+#menuBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  order: 3;
+  width: 40px;
+  height: 40px;
+  font-size: 20px;
+  line-height: 1;
+  background: transparent;
+  color: var(--text);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  cursor: pointer;
+  transition: border-color 0.15s, background 0.15s;
+}
+#menuBtn:hover,
+header.menu-open #menuBtn {
+  background: var(--panel2);
+  border-color: var(--accent);
+}
+#headerPanel {
+  display: none;
+  position: absolute;
+  top: calc(100% + 6px);
+  right: 20px;
+  width: min(320px, calc(100vw - 32px));
+  flex-direction: column;
+  gap: 10px;
+  padding: 10px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  box-shadow: var(--shadow);
+  z-index: 20;
+}
+header.menu-open #headerPanel {
+  display: flex;
+}
+nav {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4px;
+}
+nav button {
+  font: inherit;
+  font-size: 14px;
+  padding: 9px 12px;
+  text-align: left;
+  cursor: pointer;
+  background: transparent;
+  color: var(--muted);
+  border: none;
+  border-radius: 6px;
+  transition: 0.15s;
+}
+nav button:not(.active):hover {
+  background: var(--panel2);
+  color: var(--text);
+}
+nav button.active {
+  background: var(--accent2);
+  color: #fff;
+}
+#search {
+  order: 2;
+  flex: 1;
+  min-width: 150px;
+  max-width: 360px;
+  margin-left: auto;
+  padding: 8px 14px;
+  font: inherit;
+  font-size: 16px;
+  color: var(--text);
+  background: var(--panel2);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.15s;
+}
+#search:focus {
+  border-color: var(--accent);
+}
+#search::placeholder {
+  color: var(--muted);
+}
